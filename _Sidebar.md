@@ -24,6 +24,12 @@
 * [Text Choose](https://github.com/guihcs/learn_read/wiki/Text-Choose)
 * [Text Read](https://github.com/guihcs/learn_read/wiki/Text-Read)
 
+**Widgets**
+
+* [Confirm Button](https://github.com/guihcs/learn_read/wiki/Confirm-Button)
+
+**Exercises**
+
 ### Navigation
 
 * [Navigation](https://github.com/guihcs/learn_read/wiki/Navigation)
