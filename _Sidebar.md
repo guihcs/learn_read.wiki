@@ -10,8 +10,18 @@
 
 **Exercise**
 
+* [Exercise Page](https://github.com/guihcs/learn_read/wiki/Exercise-Page)
+* [Exercise Tab](https://github.com/guihcs/learn_read/wiki/Exercise-Tab)
+
 **Finish**
+
+* [Exercise Finish](https://github.com/guihcs/learn_read/wiki/Exercise-Finish)
 
 **Progress**
 
+* [Progress](https://github.com/guihcs/learn_read/wiki/Progress)
+
 **Reading**
+
+* [Text Choose](https://github.com/guihcs/learn_read/wiki/Text-Choose)
+* [Text Read](https://github.com/guihcs/learn_read/wiki/Text-Read)
