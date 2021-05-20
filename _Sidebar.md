@@ -2,8 +2,6 @@
 
 * [Home](https://github.com/guihcs/learn_read/wiki)
 
-***
-
 ### Widget Tree
 
 * [Home Page](https://github.com/guihcs/learn_read/wiki/HomePage)
@@ -26,6 +24,6 @@
 * [Text Choose](https://github.com/guihcs/learn_read/wiki/Text-Choose)
 * [Text Read](https://github.com/guihcs/learn_read/wiki/Text-Read)
 
-***
-
 ### Navigation
+
+* [Navigation](https://github.com/guihcs/learn_read/wiki/Navigation)
