@@ -30,6 +30,8 @@
 
 **Exercises**
 
+* [Find From Speak](https://github.com/guihcs/learn_read/wiki/Find-From-Speak)
+
 ### Navigation
 
 * [Navigation](https://github.com/guihcs/learn_read/wiki/Navigation)
