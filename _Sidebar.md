@@ -2,7 +2,7 @@
 
 ### Widget Tree
 
-* [Home](https://github.com/guihcs/learn_read/wiki/HomePage)
+* [Home Page](https://github.com/guihcs/learn_read/wiki/HomePage)
 
 **Exercise**
 
