@@ -31,6 +31,7 @@
 **Exercises**
 
 * [Find From Speak](https://github.com/guihcs/learn_read/wiki/Find-From-Speak)
+* [Read Word](https://github.com/guihcs/learn_read/wiki/Read-Word)
 
 ### Navigation
 
